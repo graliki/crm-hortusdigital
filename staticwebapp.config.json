@@ -1,0 +1,9 @@
+{
+  "routes": [
+    {
+      "route": "/*",
+      "redirect": "https://orgd6a7846d.crm4.dynamics.com",
+      "statusCode": 302
+    }
+  ]
+}
